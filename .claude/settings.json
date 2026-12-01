@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -I .claude/skills/auditar-repo/scanner.py:*)",
+      "Bash(python -I .claude/skills/auditar-repo/clonar_seguro.py:*)",
+      "Bash(python -I .claude/skills/auditar-repo/gerar_pacote.py:*)",
+      "Bash(python -I ../_ponte-auditoria/ferramentas/ponte.py:*)",
+      "Bash(python -I testes/rodar_testes.py:*)",
+      "Bash(python -I -m zipfile -l:*)",
+      "Bash(git -C:*)",
+      "Read(~/auditor-quarentena/**)",
+      "Read(../_ponte-auditoria/**)",
+      "Edit(../_ponte-auditoria/laudos/**)",
+      "Edit(./relatorios/**)"
+    ],
+    "deny": [
+      "Edit(~/auditor-quarentena/**)",
+      "Bash(npm install:*)",
+      "Bash(npm i:*)",
+      "Bash(npm ci:*)",
+      "Bash(npm run:*)",
+      "Bash(npx:*)",
+      "Bash(pnpm:*)",
+      "Bash(yarn:*)",
+      "Bash(bun:*)",
+      "Bash(bunx:*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(uv:*)",
+      "Bash(uvx:*)",
+      "Bash(pipx:*)",
+      "Bash(make:*)",
+      "Bash(docker:*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.claude/.credentials.json)",
+      "Read(**/.env)"
+    ],
+    "additionalDirectories": [
+      "../_ponte-auditoria"
+    ]
+  }
+}
